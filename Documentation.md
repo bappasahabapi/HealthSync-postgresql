@@ -111,3 +111,21 @@ in admin section
 Request-validation, Global try-catch, middleware , login, token work
 
 - 1: Reduce `Try-Catch Redundancy`
+- 2: Implementing Request Validation Middleware: P-1
+- 3: Implementing Request Validation Middleware: P-2 
+    - `admin.route` working file: update route part
+    -Check validation to req.body data: thats why we need zod package [npm i zod]
+    - To handle the validation first install zod
+    - then make a zod schema
+
+- 5: Creating User Login Functionality
+- 6: Generating Access Tokens for User Login
+- 7: Generating Refresh Tokens and Setting It on Cookie
+- 8: Building jwtHelper for Token Generation
+- 9: Extracting Refresh Token from Cookies for Access Token Generation
+    - must set cookie parsar other wise get undefined `[npm i cookie-parser]`
+- 10: Generating Access Token Using Refresh Token
+    - first check is the token is valid or not
+- 11: Resolving Type Errors and Adding User Status Filter to Find Active Users
+- 12: configure environment variable
+    - install dotenv
